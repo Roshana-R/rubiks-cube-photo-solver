@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rubik's Cube Photo Solver</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>📷 <span>Rubik’s Cube</span> Photo Solver</h1>
+
+  <div class="camera-area">
+    <video id="video" autoplay></video>
+    <canvas id="canvas" width="300" height="300"></canvas>
+  </div>
+
+  <div class="controls">
+    <button onclick="captureFace()">Capture Face</button>
+    <p id="faceLabel">Face: U</p>
+    <button onclick="solveFromPhotos()">Solve Cube</button>
+    <button onclick="resetAll()">Reset</button>
+  </div>
+
+  <div id="instructions"></div>
+</div>
+
+
+<script src="camera.js"></script>
+<script src="colorDetect.js"></script>
+<script src="solver.js"></script>
+<script src="cube3d.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>
